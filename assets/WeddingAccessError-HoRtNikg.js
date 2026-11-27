@@ -1,0 +1,2 @@
+import{j as e}from"./radix-Dycxxo2l.js";import{B as t}from"./index-CkugPHon.js";function i({onRetry:r}){return e.jsxs("div",{role:"alert",className:"rounded-lg border border-destructive/40 bg-destructive/5 p-4 my-4 flex flex-wrap items-center justify-between gap-3",children:[e.jsx("p",{className:"text-sm",children:"We couldn't load your wedding. Nothing has been changed."}),e.jsx(t,{size:"sm",variant:"outline",onClick:r,children:"Try again"})]})}export{i as W};
+//# sourceMappingURL=WeddingAccessError-HoRtNikg.js.map

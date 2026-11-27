@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Static sitemap of public, indexable routes.
+  Dynamic content (suppliers, blog posts, location/category pages, real weddings)
+  is published via additional sitemaps referenced in /robots.txt:
+    - https://kdxcltsibfiytpgkvxsy.supabase.co/functions/v1/generate-sitemap
+    - https://kdxcltsibfiytpgkvxsy.supabase.co/functions/v1/seo-sitemap
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://everafterlist.com/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://everafterlist.com/about</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://everafterlist.com/contact</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://everafterlist.com/help</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://everafterlist.com/features</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://everafterlist.com/features/guest-list</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/features/rsvps</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/features/seating-plan</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/features/wedding-website</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/features/budget</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/features/checklist</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+
+  <!-- Directory & inspiration -->
+  <url><loc>https://everafterlist.com/directory</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://everafterlist.com/inspiration</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/blog</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://everafterlist.com/open-days</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://everafterlist.com/cultural-attire</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+
+  <!-- Tools -->
+  <url><loc>https://everafterlist.com/tools/wedding-budget-calculator</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Marketing / campaign landing pages -->
+  <url><loc>https://everafterlist.com/for-suppliers</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://everafterlist.com/for-venues</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://everafterlist.com/plan-everything</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/find-suppliers</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/free-tools</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+
+  <!-- Business / suppliers public pages -->
+  <url><loc>https://everafterlist.com/business</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://everafterlist.com/business/pricing</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://everafterlist.com/business/venue/pricing</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://everafterlist.com/business/crm-pro</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://everafterlist.com/list-your-venue</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://everafterlist.com/advertise-wedding-business</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+
+  <!-- Auth -->
+
+  <!-- Legal -->
+  <url><loc>https://everafterlist.com/privacy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://everafterlist.com/terms</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://everafterlist.com/supplier-terms</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://everafterlist.com/venue-terms</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+
+  <!-- UK-wide category landing pages (Phase 2 clean routes) -->
+  <url><loc>https://everafterlist.com/wedding-venues/uk</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://everafterlist.com/wedding-planners/uk</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://everafterlist.com/wedding-photographers/uk</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://everafterlist.com/wedding-videographers/uk</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://everafterlist.com/wedding-florists/uk</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://everafterlist.com/wedding-caterers/uk</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://everafterlist.com/wedding-cakes/uk</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/wedding-djs/uk</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/wedding-bands/uk</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/wedding-hair-makeup/uk</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/wedding-celebrants/uk</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/wedding-transport/uk</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://everafterlist.com/weddings</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/northumberland</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/hexham</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/alnwick</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/tyne-and-wear</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/newcastle</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/county-durham</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/durham</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/yorkshire</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/north-yorkshire</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/west-yorkshire</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/south-yorkshire</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/east-yorkshire</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/york</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/harrogate</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/leeds</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/sheffield</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/cumbria</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/lancashire</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/greater-manchester</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/merseyside</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/cheshire</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/derbyshire</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/essex</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/kent</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/surrey</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/sussex</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/oxfordshire</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://everafterlist.com/weddings/london</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+</urlset>

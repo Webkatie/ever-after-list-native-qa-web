@@ -1,0 +1,2 @@
+function s(t,n,o){let f=0,i=n,_=o,r=-1,c=-1;for(let I=0;I<o;I++)for(let e=0;e<n;e++){const N=(I*n+e)*4;t[N+3]>64&&!(t[N]>235&&t[N+1]>235&&t[N+2]>235)&&(f++,e<i&&(i=e),e>r&&(r=e),I<_&&(_=I),I>c&&(c=I))}return f>=60&&r-i+1>=30&&c-_+1>=8}function u(t){if(!t||!t.width||!t.height)return!1;const n=t.getContext("2d");if(!n)return!1;const{data:o,width:f,height:i}=n.getImageData(0,0,t.width,t.height);return s(o,f,i)}export{u as c};
+//# sourceMappingURL=signatureInk-DnNJ6o-C.js.map

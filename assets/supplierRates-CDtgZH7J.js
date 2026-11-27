@@ -1,0 +1,2 @@
+const s={all:"All year",peak:"Peak season",shoulder:"Shoulder season",off_peak:"Off-peak"},n={any:"Any day",weekday:"Mon–Thu",friday:"Friday",saturday:"Saturday",sunday:"Sunday",weekend:"Fri–Sun"},e=a=>`£${Number(a).toLocaleString("en-GB",{maximumFractionDigits:2})}`,r=a=>`${e(a.price)}${a.price_type==="per_guest"?" pp":""}`;export{n as D,s as S,r as f,e as g};
+//# sourceMappingURL=supplierRates-CDtgZH7J.js.map

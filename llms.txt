@@ -1,0 +1,44 @@
+# Ever After List
+
+> The UK's trusted wedding directory and planning platform. Couples discover and book vetted wedding venues and suppliers across the UK, while planning their day with tools for guest lists, budgets, checklists, timelines, seating charts, and a free wedding website.
+
+## Core pages
+
+- [Home](/): Wedding inspiration, featured suppliers, and planning tools.
+- [About](/about): Who we are and how Ever After List works.
+- [Contact](/contact): Get in touch with the team.
+- [Pricing](/pricing): Supplier subscription plans and couple features.
+- [Blog](/blog): Wedding planning advice, trends, and real wedding stories.
+
+## For couples
+
+- [Couple sign up](/auth): Create a free account to start planning.
+- [Wedding cost estimator](/wedding-cost-estimator): Estimate your UK wedding budget.
+- [Real weddings](/real-weddings): Browse real UK weddings for inspiration.
+- [Brides Lounge](/brides-lounge): Community discussions for couples planning a wedding.
+
+## Directory
+
+- [All suppliers](/directory): Search wedding suppliers by location, type, and price.
+- [Wedding venues](/wedding-venues): Browse UK wedding venues.
+- [Wedding photographers](/wedding-photographers): Find a UK wedding photographer.
+- [Venue comparison](/compare-venues): Compare wedding venues side by side.
+- [Top 10 lists](/best): Curated "best of" lists by region and category.
+- [Location & category guides](/guide): In-depth guides by UK region and supplier type.
+
+## For suppliers
+
+- [Supplier sign up](/supplier/signup): List your wedding business on Ever After List.
+- [Claim a listing](/claim): Claim an existing supplier or venue listing.
+- [Partner referral program](/partners): Refer suppliers and earn rewards.
+
+## Legal
+
+- [Privacy policy](/privacy)
+- [Terms of service](/terms)
+- [Cookie policy](/cookies)
+
+## Machine-readable
+
+- [Sitemap](/sitemap.xml)
+- [Robots](/robots.txt)

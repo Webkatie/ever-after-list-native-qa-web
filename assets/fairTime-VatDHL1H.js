@@ -1,0 +1,2 @@
+import{u}from"./ukTime-Cr0-u0kk.js";const r=e=>e?e.slice(0,5):null;function a(e){const t=r(e.start_time),n=r(e.end_time);return!!t&&!!n&&n<=t}function c(e){const t=r(e.start_time);if(!t)return null;const n=r(e.end_time);return n?a(e)?`From ${t} (finish time unclear, please check with the venue)`:`${t} – ${n}`:t}function m(e,t=new Date){const{date:n,time:s}=u(t);if(n!==e.event_date)return n>e.event_date;const i=r(e.end_time);return i&&!a(e)?s>=i:!1}export{c as a,a as e,m as f};
+//# sourceMappingURL=fairTime-VatDHL1H.js.map

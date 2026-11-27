@@ -1,0 +1,2 @@
+import{j as e}from"./radix-Dycxxo2l.js";import{b5 as s}from"./lucide-BKlvQ7_1.js";function o({area:r}){return e.jsxs("div",{className:"mb-4 flex items-center gap-2 rounded-lg border border-amber-200 bg-amber-50 px-4 py-2 text-sm text-amber-900",children:[e.jsx(s,{className:"h-4 w-4"}),"You have view-only access to ",r,". Ask the wedding owner to grant edit permission if you need to make changes."]})}export{o as R};
+//# sourceMappingURL=ReadOnlyBanner-N8tEL271.js.map

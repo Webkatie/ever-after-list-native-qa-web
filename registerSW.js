@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/ever-after-list-native-qa-web/sw.js', { scope: '/ever-after-list-native-qa-web/' })})}

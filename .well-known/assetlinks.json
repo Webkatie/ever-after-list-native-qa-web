@@ -1,0 +1,18 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.everafterlist.pro",
+      "sha256_cert_fingerprints": ["A9:55:A9:FD:AF:63:28:F8:42:78:9E:63:0A:63:A7:54:C0:FB:02:74:97:A9:F8:C4:67:91:34:E7:9F:B4:2B:C7"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.everafterlist.app",
+      "sha256_cert_fingerprints": ["7E:53:9F:C3:F0:6A:B1:F2:FD:AC:CE:AF:5C:7F:09:71:A2:22:C7:03:BD:5A:BE:66:E3:36:81:B2:E7:BE:8D:73"]
+    }
+  }
+]

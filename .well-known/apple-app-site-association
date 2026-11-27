@@ -1,0 +1,47 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["6XBVUNBQ4J.com.everafterlist.pro"],
+        "appID": "6XBVUNBQ4J.com.everafterlist.pro",
+        "paths": ["/pro/*", "NOT /pro/login", "NOT /auth*"],
+        "components": [
+          { "/": "/auth*", "exclude": true, "comment": "OAuth callbacks must stay in the browser" },
+          { "/": "/pro/login", "exclude": true, "comment": "Login handled in-app already" },
+          { "/": "/pro/*", "comment": "Pro app deep links" }
+        ]
+      },
+      {
+        "appIDs": ["6XBVUNBQ4J.com.everafterlist.couple"],
+        "appID": "6XBVUNBQ4J.com.everafterlist.couple",
+        "paths": [
+          "/couple/*",
+          "/wedding/*",
+          "/share/*",
+          "/real-wedding/*",
+          "/supplier/*",
+          "/venue/*",
+          "/directory*",
+          "NOT /auth*"
+        ],
+        "components": [
+          { "/": "/auth*", "exclude": true, "comment": "OAuth callbacks must stay in the browser" },
+          { "/": "/couple/*", "comment": "Couple app deep links" },
+          { "/": "/wedding/*", "comment": "Wedding website deep links" },
+          { "/": "/share/*", "comment": "Shared brief deep links" },
+          { "/": "/real-wedding/*", "comment": "Real wedding stories" },
+          { "/": "/supplier/*", "comment": "Supplier profiles" },
+          { "/": "/venue/*", "comment": "Venue profiles" },
+          { "/": "/directory*", "comment": "Directory search" }
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "6XBVUNBQ4J.com.everafterlist.pro",
+      "6XBVUNBQ4J.com.everafterlist.couple"
+    ]
+  }
+}

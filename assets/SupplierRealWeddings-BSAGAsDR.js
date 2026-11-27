@@ -1,0 +1,14 @@
+import{j as e}from"./radix-Dycxxo2l.js";import{a as d,L as u}from"./react-vendor-BJPDVEBP.js";import{f as _}from"./focalPoint-HkpSCwXx.js";import{s as p,i as g}from"./index-CkugPHon.js";import{C as x,a as h}from"./card-Bheorybo.js";import{a8 as j,ab as w}from"./lucide-BKlvQ7_1.js";import"./query-BTFF5TMY.js";import"./supabase-DqDbr9bY.js";import"./framer-motion-D2QcvDYR.js";const q=({supplierId:o,onEmptyChange:r})=>{const[l,c]=d.useState([]),[t,n]=d.useState(!0);d.useEffect(()=>{m()},[o]),d.useEffect(()=>{t||r==null||r(l.length===0)},[t,l.length,r]);const m=async()=>{try{const{data:s,error:i}=await p.from("real_wedding_suppliers").select(`
+          supplier_role,
+          real_weddings (
+            id,
+            couple_names,
+            wedding_date,
+            location,
+            featured_image_url,
+            focal_x,
+            focal_y,
+            is_published
+          )
+        `).eq("supplier_id",o).eq("real_weddings.is_published",!0);if(i)throw i;const f=s.filter(a=>a.real_weddings).map(a=>({id:a.real_weddings.id,couple_names:a.real_weddings.couple_names,wedding_date:a.real_weddings.wedding_date,location:a.real_weddings.location,featured_image_url:a.real_weddings.featured_image_url,focal_x:a.real_weddings.focal_x,focal_y:a.real_weddings.focal_y,supplier_role:a.supplier_role}));c(f)}catch(s){console.error("Error fetching real weddings:",s)}finally{n(!1)}};return t?e.jsx("div",{className:"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6",children:[...Array(3)].map((s,i)=>e.jsx(g,{className:"h-80"},i))}):l.length===0?null:e.jsx("div",{className:"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6",children:l.map(s=>e.jsx(u,{to:`/real-wedding/${s.id}`,children:e.jsxs(x,{className:"overflow-hidden hover:shadow-lg transition-shadow cursor-pointer",children:[e.jsx("div",{className:"aspect-[4/3] relative overflow-hidden",children:s.featured_image_url?e.jsx("img",{src:s.featured_image_url,alt:s.couple_names,style:_(s.focal_x,s.focal_y),className:"w-full h-full object-cover"}):e.jsx("div",{className:"w-full h-full bg-muted flex items-center justify-center",children:e.jsx("p",{className:"text-muted-foreground",children:"No image"})})}),e.jsxs(h,{className:"p-4",children:[e.jsx("p",{className:"mb-1 text-sm text-muted-foreground",children:s.supplier_role}),e.jsx("h3",{className:"font-semibold text-lg mb-2",children:s.couple_names}),e.jsxs("div",{className:"space-y-1 text-sm text-muted-foreground",children:[s.wedding_date&&e.jsxs("div",{className:"flex items-center gap-2",children:[e.jsx(j,{className:"h-4 w-4"}),e.jsx("span",{children:new Date(s.wedding_date).toLocaleDateString("en-GB")})]}),s.location&&e.jsxs("div",{className:"flex items-center gap-2",children:[e.jsx(w,{className:"h-4 w-4"}),e.jsx("span",{children:s.location})]})]})]})]})},s.id))})};export{q as SupplierRealWeddings};
+//# sourceMappingURL=SupplierRealWeddings-BSAGAsDR.js.map
