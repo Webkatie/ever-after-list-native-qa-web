@@ -1,2 +1,0 @@
-import{s as r}from"./index-CkugPHon.js";async function p(t){if(!t.length)return t;const{data:s,error:e}=await r.from("enquiry_private_notes").select("enquiry_id, supplier_notes, qualification_notes").in("enquiry_id",t.map(i=>i.id));if(e)throw e;const a=new Map((s??[]).map(i=>[i.enquiry_id,i]));return t.map(i=>{var n,o;return{...i,supplier_notes:((n=a.get(i.id))==null?void 0:n.supplier_notes)??null,qualification_notes:((o=a.get(i.id))==null?void 0:o.qualification_notes)??null}})}export{p as a};
-//# sourceMappingURL=enquiryPrivateNotes-D98NWVlE.js.map

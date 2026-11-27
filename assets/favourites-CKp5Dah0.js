@@ -1,2 +1,0 @@
-import{s as o}from"./index-CkugPHon.js";async function a(i,e){const{data:r,error:s}=await o.from("favourites").upsert({user_id:i,supplier_id:e},{onConflict:"user_id,supplier_id"}).select("supplier_id").single();if(s)throw s;if((r==null?void 0:r.supplier_id)!==e)throw new Error("Favourite was not saved")}async function u(i,e){const{error:r}=await o.from("favourites").delete().eq("user_id",i).eq("supplier_id",e);if(r)throw r}export{u as r,a as s};
-//# sourceMappingURL=favourites-CKp5Dah0.js.map
